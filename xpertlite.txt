@@ -39,3 +39,4 @@ SSR|ALESHA HOTEL=true
 SSR|BENHAS HOTEL=true
 PLB|PALMEERA train=false
 HWP|RINARINI=true
+PLB|PALMEERA trainn=false
